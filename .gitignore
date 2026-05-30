@@ -1,0 +1,5 @@
+node_modules/
+backend/tontine.db
+backend/.env
+frontend/dist/
+.DS_Store

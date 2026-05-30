@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="114" fill="#0A0F1E"/>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#00D4AA" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00D4AA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="letter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FFD1"/>
+      <stop offset="100%" stop-color="#00D4AA"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="256" cy="180" rx="200" ry="160" fill="url(#glow)"/>
+  <text x="256" y="375" font-size="310" text-anchor="middle"
+        fill="url(#letter)"
+        font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif"
+        font-weight="800">T</text>
+</svg>
